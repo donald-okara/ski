@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Ski has moved to [ski-html](https://github.com/donald-okara/ski-html).** You write a talk as a text file, in an editor in your browser, and demos built in Compose still work on the slides. Start with `npm install -g ski-html`.
+>
+> This version, built with Compose Multiplatform, is no longer developed. The code stays here for anyone who uses it.
+
 <p align="center">
   <img src="ski_logo.png" alt="Ski Logo" width="180" />
 </p>
